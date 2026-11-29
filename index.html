@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artesanías Andinas | Ecuador</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #eef6fc;
+      color: #102a43;
+      line-height: 1.5;
+    }
+
+    header {
+      background-color: #0b3954;
+      color: #ffffff;
+      padding: 15px 10px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      background-color: #145374;
+      padding: 8px 12px;
+      margin: 4px;
+      border-radius: 6px;
+      display: inline-block;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background-color: #1f7a8c;
+    }
+
+    .portada {
+      background: linear-gradient(135deg, #0b3954, #1f7a8c);
+      color: #ffffff;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    .portada h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .portada p {
+      font-size: 17px;
+      max-width: 650px;
+      margin: 0 auto 20px auto;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      border: none;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    .btn-azul {
+      background-color: #0077b6;
+      color: #ffffff;
+    }
+
+    .btn-azul:hover {
+      background-color: #023e8a;
+    }
+
+    .btn-wa {
+      background-color: #25d366;
+      color: #ffffff;
+    }
+
+    .btn-wa:hover {
+      background-color: #1da851;
+    }
+
+    .seccion {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 30px 15px;
+    }
+
+    .titulo {
+      text-align: center;
+      color: #0b3954;
+      font-size: 24px;
+      margin-bottom: 20px;
+      padding-bottom: 8px;
+      border-bottom: 3px solid #0077b6;
+    }
+
+    .caja-blanca {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #bce0fd;
+    }
+
+    .cuadricula {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .tarjeta {
+      background-color: #ffffff;
+      border: 1px solid #bce0fd;
+      border-radius: 10px;
+      width: 300px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(11, 57, 84, 0.1);
+    }
+
+    .tarjeta img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      background-color: #d9efff;
+      margin-bottom: 10px;
+    }
+
+    .tarjeta h3 {
+      color: #0b3954;
+      font-size: 19px;
+      margin-bottom: 6px;
+    }
+
+    .tarjeta p {
+      font-size: 14px;
+      color: #334e68;
+      margin-bottom: 10px;
+    }
+
+    .precio {
+      font-size: 22px;
+      font-weight: bold;
+      color: #0077b6;
+      margin: 10px 0;
+    }
+
+    .promo-badge {
+      background-color: #0077b6;
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    .admin-box {
+      background-color: #d9efff;
+      border: 2px solid #0077b6;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 25px;
+    }
+
+    .admin-box h3 {
+      color: #0b3954;
+      margin-bottom: 10px;
+    }
+
+    .input-texto {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #82c0ff;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .btn-borrar {
+      background-color: #d90429;
+      color: #ffffff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .wa-flotante {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      background-color: #25d366;
+      color: #ffffff;
+      padding: 14px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background-color: #0b3954;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Artesanías Andinas</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#promociones">Promociones</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="portada">
+    <h2>Auténticas Artesanías Ecuatorianas</h2>
+    <p>Elaboración y venta de tejidos, sombreros de paja toquilla, cerámica y joyería hecha a mano por artesanos de los Andes.</p>
+    <a href="#catalogo" class="btn btn-azul">Explorar Catálogo</a>
+    <a href="https://wa.me/593991234567?text=Hola%20Artesanias%20Andinas,%20quisiera%20mas%20informacion" target="_blank" class="btn btn-wa">Contactar por WhatsApp</a>
+  </section>
+
+  <section id="nosotros" class="seccion">
+    <h2 class="titulo">Sobre Nuestro Emprendimiento</h2>
+    <div class="caja-blanca">
+      <p><strong>Artesanías Andinas</strong> es un emprendimiento local dedicado a preservar el arte y la cultura del Ecuador. Cada producto es elaborado a mano utilizando técnicas ancestrales y materiales naturales de alta calidad.</p>
+      <br>
+      <p>• Elaboración 100% artesanal en Ecuador.<br>
+         • Venta directa sin intermediarios.<br>
+         • Envíos seguros a todo el país.</p>
+    </div>
+  </section>
+
+  <section id="promociones" class="seccion">
+    <h2 class="titulo">Promociones del Mes</h2>
+    <div class="cuadricula">
+      <div class="tarjeta">
+        <span class="promo-badge">OFERTA 20% DTO</span>
+        <h3>Combo Abrigo Andino</h3>
+        <p>Poncho de lana tejida en telar + bufanda artesanal de colores andinos.</p>
+        <div class="precio">$40.00</div>
+        <a href="https://wa.me/593991234567?text=Hola,%20deseo%20la%20promocion%20Combo%20Abrigo%20Andino" target="_blank" class="btn btn-wa">Pedir Oferta</a>
+      </div>
+
+      <div class="tarjeta">
+        <span class="promo-badge">ENVÍO GRATIS</span>
+        <h3>Set Decoración Hogar</h3>
+        <p>Camino de mesa bordado a mano + 2 jarrones de cerámica pintada.</p>
+        <div class="precio">$35.00</div>
+        <a href="https://wa.me/593991234567?text=Hola,%20deseo%20la%20promocion%20Set%20Decoracion%20Hogar" target="_blank" class="btn btn-wa">Pedir Oferta</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalogo" class="seccion">
+    <h2 class="titulo">Catálogo de Productos</h2>
+
+    <div class="admin-box">
+      <h3>Actualizar Catálogo (Agregar Nuevo Producto)</h3>
+      <input type="text" id="txtNombre" class="input-texto" placeholder="Nombre del producto (Ej. Chalina de alpaca)">
+      <input type="number" id="txtPrecio" class="input-texto" placeholder="Precio en dólares (Ej. 20)">
+      <input type="text" id="txtDescripcion" class="input-texto" placeholder="Descripción del producto">
+      <input type="text" id="txtImagen" class="input-texto" placeholder="Enlace de imagen (Opcional)">
+      <button type="button" onclick="agregarProducto()" class="btn btn-azul">Guardar Producto</button>
+    </div>
+
+    <div id="contenedorProductos" class="cuadricula"></div>
+  </section>
+
+  <section id="contacto" class="seccion">
+    <h2 class="titulo">Ubicación y Contacto</h2>
+    <div class="caja-blanca">
+      <p><strong>Dirección:</strong> Calle Bolívar y Montalvo, Centro Artesanal - Ecuador.</p>
+      <p><strong>Teléfono / WhatsApp:</strong> +593 99 123 4567</p>
+      <p><strong>Horario:</strong> Lunes a Sábado de 09:00 a 18:30.</p>
+      <p><strong>Correo:</strong> contacto@artesaniasandinas.ec</p>
+      <br>
+      <a href="https://wa.me/593991234567?text=Hola%20Artesanias%20Andinas,%20quisiera%20hacer%20un%20pedido" target="_blank" class="btn btn-wa">Escribir al WhatsApp</a>
+    </div>
+  </section>
+
+  <a href="https://wa.me/593991234567?text=Hola%20Artesanias%20Andinas,%20tengo%20una%20consulta" target="_blank" class="wa-flotante">WhatsApp</a>
+
+  <footer>
+    <p>Artesanías Andinas © 2026 - Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    var numeroWhatsApp = "593991234567";
+
+    function crearImagenSvg(titulo, colorFondo) {
+      var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250">' +
+                '<rect width="100%" height="100%" fill="' + colorFondo + '"/>' +
+                '<circle cx="200" cy="95" r="40" fill="#ffffff" opacity="0.25"/>' +
+                '<text x="50%" y="65%" font-family="Arial" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">' + titulo + '</text>' +
+                '<text x="50%" y="78%" font-family="Arial" font-size="14" fill="#d9efff" text-anchor="middle">Artesanía Ecuatoriana</text>' +
+                '</svg>';
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    var listaProductos = [
+      {
+        nombre: "Poncho Tradicional Otavaleño",
+        precio: "35.00",
+        descripcion: "Tejido a mano en telar de madera con lana de oveja y figuras andinas.",
+        imagen: crearImagenSvg("Poncho Otavaleño", "#0b3954")
+      },
+      {
+        nombre: "Sombrero de Paja Toquilla",
+        precio: "45.00",
+        descripcion: "Sombrero fino ecuatoriano tejido a mano con fibras naturales de toquilla.",
+        imagen: crearImagenSvg("Sombrero Paja Toquilla", "#0077b6")
+      },
+      {
+        nombre: "Vasija de Cerámica Pintada",
+        precio: "18.00",
+        descripcion: "Alfarería decorativa moldeada y pintada a mano con pigmentos minerales.",
+        imagen: crearImagenSvg("Vasija de Cerámica", "#1f7a8c")
+      },
+      {
+        nombre: "Collar Artesanal de Tagua",
+        precio: "14.00",
+        descripcion: "Joyería ecológica elaborada con marfil vegetal tallado y teñido.",
+        imagen: crearImagenSvg("Collar de Tagua", "#023e8a")
+      },
+      {
+        nombre: "Bolso Shagra Bordado",
+        precio: "22.00",
+        descripcion: "Bolso de tela resistente con bordados florales tradicionales de la sierra.",
+        imagen: crearImagenSvg("Bolso Shagra", "#145374")
+      },
+      {
+        nombre: "Tapiz Mural de los Andes",
+        precio: "28.00",
+        descripcion: "Tapiz decorativo tejido en lana con paisajes de montañas y volcanes.",
+        imagen: crearImagenSvg("Tapiz Andino", "#005f73")
+      },
+      {
+        nombre: "Bufanda de Lana de Alpaca",
+        precio: "16.00",
+        descripcion: "Bufanda suave y abrigada tejida artesanalmente con fibra de alpaca.",
+        imagen: crearImagenSvg("Bufanda de Alpaca", "#0a9396")
+      },
+      {
+        nombre: "Figura Tallada en Balsa",
+        precio: "20.00",
+        descripcion: "Escultura de aves ecuatorianas tallada en madera de balsa y pintada a pincel.",
+        imagen: crearImagenSvg("Tallado en Balsa", "#1d4e89")
+      },
+      {
+        nombre: "Pulsera Tejida Chakana",
+        precio: "8.00",
+        descripcion: "Pulsera ajustable tejida en hilo con el símbolo sagrado de la Cruz Andina.",
+        imagen: crearImagenSvg("Pulsera Chakana", "#0077b6")
+      }
+    ];
+
+    function dibujarCatalogo() {
+      var contenedor = document.getElementById("contenedorProductos");
+      var html = "";
+
+      for (var i = 0; i < listaProductos.length; i++) {
+        var item = listaProductos[i];
+        var textoWa = "Hola Artesanias Andinas, quiero pedir: " + item.nombre + " ($" + item.precio + ")";
+        var enlaceWa = "https://wa.me/" + numeroWhatsApp + "?text=" + encodeURIComponent(textoWa);
+
+        html += '<div class="tarjeta">';
+        html += '<img src="' + item.imagen + '" alt="' + item.nombre + '">';
+        html += '<h3>' + item.nombre + '</h3>';
+        html += '<p>' + item.descripcion + '</p>';
+        html += '<div class="precio">$' + item.precio + '</div>';
+        html += '<a href="' + enlaceWa + '" target="_blank" class="btn btn-wa">Pedir por WhatsApp</a><br>';
+        html += '<button type="button" onclick="borrarProducto(' + i + ')" class="btn-borrar">Eliminar</button>';
+        html += '</div>';
+      }
+
+      contenedor.innerHTML = html;
+    }
+
+    function agregarProducto() {
+      var nombre = document.getElementById("txtNombre").value;
+      var precio = document.getElementById("txtPrecio").value;
+      var descripcion = document.getElementById("txtDescripcion").value;
